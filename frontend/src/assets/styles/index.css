@@ -4,6 +4,7 @@
   --card-bg: #ffffff;
   --border-color: #ddd;
   --review-bg: #f4f4f4;
+   font-family: "Poppins", sans-serif;
 }
 
 [data-theme='dark'] {
